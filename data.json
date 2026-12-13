@@ -1,0 +1,27 @@
+{
+  "seed": 7,
+  "margin": 38,
+  "printDensity": 2,
+  "totalLines": 10000,
+  "linesPerFrame": 40,
+  "alpha": 5,
+  "sleepRange": [4, 10],
+  "muRange": [0.2, 4],
+  "stepsRange": [2000, 15000],
+  "linesRange": [15, 140],
+  "moods": {
+    "great": "#e76f51",
+    "good": "#2a9d8f",
+    "ok": "#8d99ae",
+    "bad": "#264653"
+  },
+  "days": [
+    {"day": 1, "sleep": 7.5, "steps": 8400, "mood": "good"},
+    {"day": 2, "sleep": 6.0, "steps": 5200, "mood": "ok"},
+    {"day": 3, "sleep": 8.0, "steps": 11000, "mood": "great"},
+    {"day": 4, "sleep": 5.0, "steps": 3000, "mood": "bad"},
+    {"day": 5, "sleep": 7.0, "steps": 9600, "mood": "good"},
+    {"day": 6, "sleep": 9.5, "steps": 14000, "mood": "great"},
+    {"day": 7, "sleep": 9.0, "steps": 4000, "mood": "good"}
+  ]
+}

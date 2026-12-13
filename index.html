@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My week — moods</title>
+<meta name="claude:search" content="A simple p5.js page: pick a mood (great, good, ok, bad) for each day from Monday to Sunday and a data-art drawing is generated from Van der Pol flow lines. Sleep sets the loop shape, steps set the number of lines, mood sets the colour; each mood colour can be changed with a colour picker.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+</head>
+<body>
+
+<h1>My week</h1>
+<p>Choose how you felt each day. The drawing updates right away.</p>
+
+<form id="moods">
+  <p><label>Monday <select data-day="0"></select></label></p>
+  <p><label>Tuesday <select data-day="1"></select></label></p>
+  <p><label>Wednesday <select data-day="2"></select></label></p>
+  <p><label>Thursday <select data-day="3"></select></label></p>
+  <p><label>Friday <select data-day="4"></select></label></p>
+  <p><label>Saturday <select data-day="5"></select></label></p>
+  <p><label>Sunday <select data-day="6"></select></label></p>
+</form>
+
+<h2>Mood colours</h2>
+<p>One colour per mood. Click a colour to change it.</p>
+<div id="colours"></div>
+
+<p><button type="button" id="save">Save SVG</button></p>
+
+<div id="art"></div>
+
+<script src="sketch.js"></script>
+</body>
+</html>
